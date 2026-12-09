@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title> Multimedia University of Kenya</title>
+    <link rel="stylesheet" href="style.css/style.css">
+</head>
+<body>
+   
+<main>
+        <body>
+    <div class="top-strip">
+        <a href="#">Library</a>
+        <a href="#">Contact Us</a>
+    </div>
+
+    <header>
+    <!--   <img src="image.webp" alt="MMU Logo" width="150"> -->
+        <nav>
+            <a href="index.html" class="active">Home</a>
+            <a href="about.html">About</a>
+        </nav>
+    </header>
+
+    <main>
+        <noscript>
+            <p>JavaScript is turned off, so the search can't work. Please turn it on to see the papers.</p>
+        </noscript>
+        <section class="hero" id="introduction">
+            <h1>Past Examination Papers</h1>
+            <a href="#search">MM past paper repository</a>
+        </section>
+
+        <section id="search">
+            <h2>Search for paper</h2>
+            <form>
+                <div>
+                    <label for="course">Course Name or Course Code</label>
+                    <input type="search" id="course" name="course" placeholder="e.g. ICS 2201 or Computer Science">
+                </div>
+                <div>
+                    <label for="study-year">Current year of study</label>
+                    <select id="study-year" name="study-year">
+                        <option value="">Choose year</option>
+                        <option value="1">Year 1</option>
+                        <option value="2">Year 2</option>
+                        <option value="3">Year 3</option>
+                        <option value="4">Year 4</option>
+                        <option value="5">Year 5</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="paper-year">Year paper was done</label>
+                    <select id="paper-year" name="paper-year">
+                        <option value="">Choose year</option>
+                    </select>
+                </div>
+                <button type="submit">Search paper</button>
+            </form>
+        </section>
+        <!-- Results -->
+<section id="results">
+    <h2>Available papers</h2>
+    <p id="result-message" aria-live="polite">Loading...</p>
+    <p id="result-hint"></p>
+    <ul id="results-list" class="paper-list"></ul>
+    <button type="button" id="show-more" hidden>Show more</button>
+    <button type="button" id="retry-button" hidden>Try again</button>
+</section>
+        <section id="how-it-works">
+            <h2> How it works</h2>
+            <ol>
+                <li>Input your Course Name/Course Code</li>
+                <li>Select your Current Year of Study</li>
+                <li>Find year paper was done</li>
+                <li>Submit then select your paper</li>
+            </ol>
+        </section>
+        
+</main>
+    <footer>
+        <p>Made by GOT</p>
+    </footer>
+        <script type="module" src="script.js"></script>
+</body>
+</html>
